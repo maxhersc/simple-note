@@ -1,0 +1,25 @@
+{
+  "name": "antionote-clone",
+  "productName": "AntioNote Clone",
+  "version": "0.1.0",
+  "description": "Lightweight note-taking app inspired by AntioNote",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --mac"
+  },
+  "dependencies": {
+    "marked": "^6.0.0"
+  },
+  "devDependencies": {
+    "electron": "^26.2.0",
+    "electron-builder": "^23.6.0"
+  },
+  "build": {
+    "appId": "com.example.antionoteclone",
+    "files": ["**/*"],
+    "mac": {
+      "target": ["dmg", "zip"]
+    }
+  }
+}
